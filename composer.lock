@@ -4,7 +4,11 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
+<<<<<<< HEAD
     "content-hash": "b955dcb1fbb6f3fe2cd0d55388d3ae7d",
+=======
+    "content-hash": "cda2add6397422fb1a2eb5b9207f1575",
+>>>>>>> Fachrezi
     "packages": [
         {
             "name": "brick/math",
@@ -217,6 +221,7 @@
         },
         {
             "name": "doctrine/inflector",
+<<<<<<< HEAD
             "version": "2.1.0",
             "source": {
                 "type": "git",
@@ -227,13 +232,29 @@
                 "type": "zip",
                 "url": "https://api.github.com/repos/doctrine/inflector/zipball/6d6c96277ea252fc1304627204c3d5e6e15faa3b",
                 "reference": "6d6c96277ea252fc1304627204c3d5e6e15faa3b",
+=======
+            "version": "2.1.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/doctrine/inflector.git",
+                "reference": "46351b6812b7b6d52b82c3efa5dfb786a198ec88"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/doctrine/inflector/zipball/46351b6812b7b6d52b82c3efa5dfb786a198ec88",
+                "reference": "46351b6812b7b6d52b82c3efa5dfb786a198ec88",
+>>>>>>> Fachrezi
                 "shasum": ""
             },
             "require": {
                 "php": "^7.2 || ^8.0"
             },
             "require-dev": {
+<<<<<<< HEAD
                 "doctrine/coding-standard": "^12.0 || ^13.0",
+=======
+                "doctrine/coding-standard": "^12.0 || ^14.0",
+>>>>>>> Fachrezi
                 "phpstan/phpstan": "^1.12 || ^2.0",
                 "phpstan/phpstan-phpunit": "^1.4 || ^2.0",
                 "phpstan/phpstan-strict-rules": "^1.6 || ^2.0",
@@ -287,7 +308,11 @@
             ],
             "support": {
                 "issues": "https://github.com/doctrine/inflector/issues",
+<<<<<<< HEAD
                 "source": "https://github.com/doctrine/inflector/tree/2.1.0"
+=======
+                "source": "https://github.com/doctrine/inflector/tree/2.1.1"
+>>>>>>> Fachrezi
             },
             "funding": [
                 {
@@ -303,7 +328,11 @@
                     "type": "tidelift"
                 }
             ],
+<<<<<<< HEAD
             "time": "2025-08-10T19:31:58+00:00"
+=======
+            "time": "2026-10-26T08:14:14+00:00"
+>>>>>>> Fachrezi
         },
         {
             "name": "doctrine/lexer",
@@ -646,6 +675,7 @@
         },
         {
             "name": "guzzlehttp/guzzle",
+<<<<<<< HEAD
             "version": "8.3.0",
             "source": {
                 "type": "git",
@@ -656,6 +686,18 @@
                 "type": "zip",
                 "url": "https://api.github.com/repos/guzzle/guzzle/zipball/b920e5fcaf81d761b8fabe600ca90999beaefdb7",
                 "reference": "b920e5fcaf81d761b8fabe600ca90999beaefdb7",
+=======
+            "version": "8.3.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/guzzle/guzzle.git",
+                "reference": "7d9b1f430bb65ac664e120af227bf9a795ad6333"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/7d9b1f430bb65ac664e120af227bf9a795ad6333",
+                "reference": "7d9b1f430bb65ac664e120af227bf9a795ad6333",
+>>>>>>> Fachrezi
                 "shasum": ""
             },
             "require": {
@@ -752,7 +794,11 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
+<<<<<<< HEAD
                 "source": "https://github.com/guzzle/guzzle/tree/8.3.0"
+=======
+                "source": "https://github.com/guzzle/guzzle/tree/8.3.1"
+>>>>>>> Fachrezi
             },
             "funding": [
                 {
@@ -768,7 +814,11 @@
                     "type": "tidelift"
                 }
             ],
+<<<<<<< HEAD
             "time": "2026-10-18T13:38:43+00:00"
+=======
+            "time": "2026-10-25T21:35:34+00:00"
+>>>>>>> Fachrezi
         },
         {
             "name": "guzzlehttp/promises",
@@ -2145,6 +2195,7 @@
         },
         {
             "name": "nesbot/carbon",
+<<<<<<< HEAD
             "version": "3.15.0",
             "source": {
                 "type": "git",
@@ -2155,6 +2206,18 @@
                 "type": "zip",
                 "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/217d38553209bdb44e01590d9e9a2e4df8354cce",
                 "reference": "217d38553209bdb44e01590d9e9a2e4df8354cce",
+=======
+            "version": "3.15.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/CarbonPHP/carbon.git",
+                "reference": "ce0e5636fae7d1e99856eb70cae4c719a284aa08"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/ce0e5636fae7d1e99856eb70cae4c719a284aa08",
+                "reference": "ce0e5636fae7d1e99856eb70cae4c719a284aa08",
+>>>>>>> Fachrezi
                 "shasum": ""
             },
             "require": {
@@ -2247,7 +2310,11 @@
                     "type": "tidelift"
                 }
             ],
+<<<<<<< HEAD
             "time": "2026-10-18T18:27:53+00:00"
+=======
+            "time": "2026-10-25T14:32:48+00:00"
+>>>>>>> Fachrezi
         },
         {
             "name": "nette/schema",
@@ -6080,6 +6147,7 @@
         },
         {
             "name": "vlucas/phpdotenv",
+<<<<<<< HEAD
             "version": "v5.7.0",
             "source": {
                 "type": "git",
@@ -6090,6 +6158,18 @@
                 "type": "zip",
                 "url": "https://api.github.com/repos/phpdotenv/phpdotenv/zipball/301c07936b16d88628b126b01d082ba153cf4c40",
                 "reference": "301c07936b16d88628b126b01d082ba153cf4c40",
+=======
+            "version": "v5.8.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/phpdotenv/phpdotenv.git",
+                "reference": "96149103e62ac67e915f6d2ef59b72dee2e011e0"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/phpdotenv/phpdotenv/zipball/96149103e62ac67e915f6d2ef59b72dee2e011e0",
+                "reference": "96149103e62ac67e915f6d2ef59b72dee2e011e0",
+>>>>>>> Fachrezi
                 "shasum": ""
             },
             "require": {
@@ -6116,7 +6196,11 @@
                     "forward-command": false
                 },
                 "branch-alias": {
+<<<<<<< HEAD
                     "dev-master": "5.6-dev"
+=======
+                    "dev-master": "5.8-dev"
+>>>>>>> Fachrezi
                 }
             },
             "autoload": {
@@ -6147,8 +6231,13 @@
                 "environment"
             ],
             "support": {
+<<<<<<< HEAD
                 "issues": "https://github.com/vlucas/phpdotenv/issues",
                 "source": "https://github.com/vlucas/phpdotenv/tree/v5.7.0"
+=======
+                "issues": "https://github.com/phpdotenv/phpdotenv/issues",
+                "source": "https://github.com/phpdotenv/phpdotenv/tree/v5.8.0"
+>>>>>>> Fachrezi
             },
             "funding": [
                 {
@@ -6160,7 +6249,11 @@
                     "type": "tidelift"
                 }
             ],
+<<<<<<< HEAD
             "time": "2026-08-24T18:07:49+00:00"
+=======
+            "time": "2026-10-25T16:26:19+00:00"
+>>>>>>> Fachrezi
         },
         {
             "name": "voku/portable-ascii",
@@ -6239,6 +6332,7 @@
     ],
     "packages-dev": [
         {
+<<<<<<< HEAD
             "name": "brianium/paratest",
             "version": "v7.20.0",
             "source": {
@@ -6599,6 +6693,8 @@
             "time": "2026-02-07T07:09:04+00:00"
         },
         {
+=======
+>>>>>>> Fachrezi
             "name": "fakerphp/faker",
             "version": "v1.24.1",
             "source": {
@@ -6662,6 +6758,7 @@
             "time": "2024-11-21T13:46:39+00:00"
         },
         {
+<<<<<<< HEAD
             "name": "fidry/cpu-core-counter",
             "version": "1.4.1",
             "source": {
@@ -6724,6 +6821,8 @@
             "time": "2026-09-29T22:11:39+00:00"
         },
         {
+=======
+>>>>>>> Fachrezi
             "name": "filp/whoops",
             "version": "2.18.7",
             "source": {
@@ -6850,6 +6949,7 @@
             "time": "2026-03-17T11:56:53+00:00"
         },
         {
+<<<<<<< HEAD
             "name": "jean85/pretty-package-versions",
             "version": "2.1.1",
             "source": {
@@ -6910,6 +7010,8 @@
             "time": "2025-03-19T14:43:43+00:00"
         },
         {
+=======
+>>>>>>> Fachrezi
             "name": "laravel/agent-detector",
             "version": "v2.0.5",
             "source": {
@@ -6972,6 +7074,7 @@
             "time": "2026-10-20T16:40:29+00:00"
         },
         {
+<<<<<<< HEAD
             "name": "laravel/boost",
             "version": "v2.10.3",
             "source": {
@@ -7114,6 +7217,8 @@
             "time": "2026-10-21T11:50:42+00:00"
         },
         {
+=======
+>>>>>>> Fachrezi
             "name": "laravel/pail",
             "version": "v1.2.7",
             "source": {
@@ -7349,6 +7454,7 @@
             "time": "2026-09-10T10:47:55+00:00"
         },
         {
+<<<<<<< HEAD
             "name": "laravel/roster",
             "version": "v1.0.0",
             "source": {
@@ -7411,6 +7517,8 @@
             "time": "2026-07-18T17:53:15+00:00"
         },
         {
+=======
+>>>>>>> Fachrezi
             "name": "mockery/mockery",
             "version": "1.6.15",
             "source": {
@@ -7649,6 +7757,7 @@
             "time": "2026-07-15T19:09:14+00:00"
         },
         {
+<<<<<<< HEAD
             "name": "pestphp/pest",
             "version": "v4.7.8",
             "source": {
@@ -8113,6 +8222,8 @@
             "time": "2025-12-08T00:13:17+00:00"
         },
         {
+=======
+>>>>>>> Fachrezi
             "name": "phar-io/manifest",
             "version": "2.0.4",
             "source": {
@@ -8231,6 +8342,7 @@
             "time": "2022-02-21T01:04:05+00:00"
         },
         {
+<<<<<<< HEAD
             "name": "phpdocumentor/reflection-common",
             "version": "2.2.1",
             "source": {
@@ -8459,6 +8571,8 @@
             "time": "2026-09-27T20:07:45+00:00"
         },
         {
+=======
+>>>>>>> Fachrezi
             "name": "phpunit/php-code-coverage",
             "version": "12.5.8",
             "source": {
@@ -8817,6 +8931,7 @@
         },
         {
             "name": "phpunit/phpunit",
+<<<<<<< HEAD
             "version": "12.5.33",
             "source": {
                 "type": "git",
@@ -8827,6 +8942,18 @@
                 "type": "zip",
                 "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/b98e028a26c5c5ba7e4a54be96ccf35f2914d184",
                 "reference": "b98e028a26c5c5ba7e4a54be96ccf35f2914d184",
+=======
+            "version": "12.5.42",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/sebastianbergmann/phpunit.git",
+                "reference": "1d6dbe748c079e5d2b03bca1be69d0f4cc52a578"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/1d6dbe748c079e5d2b03bca1be69d0f4cc52a578",
+                "reference": "1d6dbe748c079e5d2b03bca1be69d0f4cc52a578",
+>>>>>>> Fachrezi
                 "shasum": ""
             },
             "require": {
@@ -8836,6 +8963,7 @@
                 "ext-libxml": "*",
                 "ext-mbstring": "*",
                 "ext-xmlwriter": "*",
+<<<<<<< HEAD
                 "myclabs/deep-copy": "^1.13.4",
                 "phar-io/manifest": "^2.0.4",
                 "phar-io/version": "^3.2.1",
@@ -8848,13 +8976,31 @@
                 "sebastian/cli-parser": "^4.2.1",
                 "sebastian/comparator": "^7.1.8",
                 "sebastian/diff": "^7.0.0",
+=======
+                "myclabs/deep-copy": "^1.14.0",
+                "phar-io/manifest": "^2.0.4",
+                "phar-io/version": "^3.2.1",
+                "php": ">=8.3",
+                "phpunit/php-code-coverage": "^12.5.8",
+                "phpunit/php-file-iterator": "^6.0.2",
+                "phpunit/php-invoker": "^6.0.0",
+                "phpunit/php-text-template": "^5.0.1",
+                "phpunit/php-timer": "^8.0.0",
+                "sebastian/cli-parser": "^4.2.1",
+                "sebastian/comparator": "^7.1.8",
+                "sebastian/diff": "^7.0.1",
+>>>>>>> Fachrezi
                 "sebastian/environment": "^8.1.2",
                 "sebastian/exporter": "^7.0.3",
                 "sebastian/global-state": "^8.0.3",
                 "sebastian/object-enumerator": "^7.0.0",
                 "sebastian/recursion-context": "^7.0.1",
                 "sebastian/type": "^6.0.4",
+<<<<<<< HEAD
                 "sebastian/version": "^6.0.0",
+=======
+                "sebastian/version": "^6.0.1",
+>>>>>>> Fachrezi
                 "staabm/side-effects-detector": "^1.0.5"
             },
             "bin": [
@@ -8895,7 +9041,11 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/phpunit/issues",
                 "security": "https://github.com/sebastianbergmann/phpunit/security/policy",
+<<<<<<< HEAD
                 "source": "https://github.com/sebastianbergmann/phpunit/tree/12.5.33"
+=======
+                "source": "https://github.com/sebastianbergmann/phpunit/tree/12.5.42"
+>>>>>>> Fachrezi
             },
             "funding": [
                 {
@@ -8903,7 +9053,11 @@
                     "type": "other"
                 }
             ],
+<<<<<<< HEAD
             "time": "2026-07-28T13:58:09+00:00"
+=======
+            "time": "2026-10-27T04:15:03+00:00"
+>>>>>>> Fachrezi
         },
         {
             "name": "sebastian/cli-parser",
@@ -9891,6 +10045,7 @@
             "time": "2024-10-20T05:08:20+00:00"
         },
         {
+<<<<<<< HEAD
             "name": "symfony/yaml",
             "version": "v7.4.21",
             "source": {
@@ -10026,6 +10181,8 @@
             "time": "2026-02-17T17:25:14+00:00"
         },
         {
+=======
+>>>>>>> Fachrezi
             "name": "theseer/tokenizer",
             "version": "2.0.1",
             "source": {
@@ -10074,6 +10231,7 @@
                 }
             ],
             "time": "2025-12-08T11:19:18+00:00"
+<<<<<<< HEAD
         },
         {
             "name": "webmozart/assert",
@@ -10140,6 +10298,8 @@
                 "source": "https://github.com/webmozarts/assert/tree/2.5.0"
             },
             "time": "2026-10-05T23:14:19+00:00"
+=======
+>>>>>>> Fachrezi
         }
     ],
     "aliases": [],
