@@ -1,41 +1,63 @@
 <!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
+<html lang="id">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Register - Aplikasi Laundry</title>
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.bunny.net">
-    <link href="https://fonts.bunny.net/css?family=figtree:400,600&display=swap" rel="stylesheet" />
-    <!-- Styles / Scripts -->
-    @if (file_exists(public_path('build/manifest.json')) || file_exists(public_path('hot')))
-        @vite(['resources/css/app.css', 'resources/js/app.js'])
-    @else
-        <script src="https://cdn.tailwindcss.com"></script>
-    @endif
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-[#FDFDFC] dark:bg-[#0a0a0a] text-[#1b1b1b] flex min-h-screen flex-col items-center justify-center selection:bg-[#FF2D20] selection:text-white p-6">
-    <div class="w-full max-w-md bg-white dark:bg-[#161615] rounded-lg shadow-md p-8 border border-[#e3e3e0] dark:border-[#3E3E3A]">
-        <h2 class="text-2xl font-semibold text-center mb-6 text-[#1b1b1b] dark:text-white">Form Register</h2>
-        
-        <form action="/register" method="POST" class="space-y-4">
+<body class="min-h-screen bg-gray-100 flex items-center justify-center px-4">
+    <div class="w-full max-w-md bg-white rounded-xl shadow-md p-8">
+        <h1 class="text-2xl font-bold text-gray-800 text-center">Daftar</h1>
+        <p class="text-sm text-gray-500 text-center mt-1 mb-6">Buat akun baru</p>
+
+        @if ($errors->any())
+            <div class="mb-4 rounded-lg bg-red-50 border border-red-200 text-red-600 text-sm p-3">
+                <ul class="list-disc list-inside">
+                    @foreach ($errors->all() as $error)
+                        <li>{{ $error }}</li>
+                    @endforeach
+                </ul>
+            </div>
+        @endif
+
+        <form method="POST" action="{{ route('register') }}" class="space-y-4">
             @csrf
+
             <div>
-                <label class="block text-sm font-medium mb-1 text-gray-700 dark:text-gray-300">Nama</label>
-                <input type="text" name="name" required class="w-full px-3 py-2 border rounded-md dark:bg-[#111110] dark:border-[#3E3E3A] dark:text-white focus:outline-none focus:ring-2 focus:ring-[#FF2D20]">
+                <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Nama</label>
+                <input type="text" id="name" name="name" value="{{ old('name') }}" required autofocus
+                    class="w-full rounded-lg border border-gray-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
             </div>
+
             <div>
-                <label class="block text-sm font-medium mb-1 text-gray-700 dark:text-gray-300">Email</label>
-                <input type="email" name="email" required class="w-full px-3 py-2 border rounded-md dark:bg-[#111110] dark:border-[#3E3E3A] dark:text-white focus:outline-none focus:ring-2 focus:ring-[#FF2D20]">
+                <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                <input type="email" id="email" name="email" value="{{ old('email') }}" required
+                    class="w-full rounded-lg border border-gray-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
             </div>
+
             <div>
-                <label class="block text-sm font-medium mb-1 text-gray-700 dark:text-gray-300">Password</label>
-                <input type="password" name="password" required class="w-full px-3 py-2 border rounded-md dark:bg-[#111110] dark:border-[#3E3E3A] dark:text-white focus:outline-none focus:ring-2 focus:ring-[#FF2D20]">
+                <label for="password" class="block text-sm font-medium text-gray-700 mb-1">Password</label>
+                <input type="password" id="password" name="password" required
+                    class="w-full rounded-lg border border-gray-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
             </div>
-            <button type="submit" class="w-full py-2 px-4 bg-[#FF2D20] hover:bg-red-600 text-white font-semibold rounded-md transition duration-200">
+
+            <div>
+                <label for="password_confirmation" class="block text-sm font-medium text-gray-700 mb-1">Konfirmasi Password</label>
+                <input type="password" id="password_confirmation" name="password_confirmation" required
+                    class="w-full rounded-lg border border-gray-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+            </div>
+
+            <button type="submit"
+                class="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg py-2 transition">
                 Daftar
             </button>
         </form>
+
+        <p class="text-sm text-gray-600 text-center mt-6">
+            Sudah punya akun?
+            <a href="{{ route('login') }}" class="text-blue-600 hover:underline">Login</a>
+        </p>
     </div>
 </body>
 </html>
